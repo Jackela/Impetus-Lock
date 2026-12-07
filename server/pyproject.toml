@@ -9,7 +9,7 @@ packages = [{include = "server"}]
 [tool.poetry.dependencies]
 python = "^3.11"
 fastapi = ">=0.131,<0.166"
-uvicorn = {extras = ["standard"], version = ">=0.40,<0.55"}
+uvicorn = {extras = ["standard"], version = ">=0.40,<0.56"}
 pydantic = "^2.9.0"
 # Upstream #2945 allows jiter wheels built for the final CPython 3.15 ABI.
 instructor = [
